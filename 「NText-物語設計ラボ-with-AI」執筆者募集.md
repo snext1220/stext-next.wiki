@@ -38,9 +38,7 @@ AIを使おう。そして、人間の魂を作品へどう込め、凝縮する
 
 1. [シナリオ制作用 AI プロジェクト（scenario-authoring-kit）](https://snext1220.github.io/stext-next/download/scenario-authoring-kit.zip)をダウンロードし、新しいフォルダーに展開します。
 2. [AI制作マニュアル](https://snext1220.github.io/stext-next/manual/ai-authoring.html)を参考に、原案や作りたい物語について AI と相談します。VS Code と GitHub Copilot または Claude Code を使う手順を案内しています。
-3. AIが提案した構成や分岐を読み、納得できるまで相談・調整します。構成を決めてから、本文やシナリオデータの制作に進みます。
-4. AIの支援を受けながら作品を制作し、Playground で検査・試遊します。主な分岐や結末を実際に確認し、必要に応じて修正します。
-5. 作品ができたら、[Playgroundからの投稿手順](https://snext1220.github.io/stext-next/manual/playground-submission.html)に沿って投稿します。その際、
-  - 提出フォームの「分類」に `AIx` と明記してください。ほかの分類がある場合は、カンマで区切って入力します。
+3. AIの支援を受けながら作品を制作し、Playground で検査・試遊します。主な分岐や結末を実際に確認し、必要に応じて修正します。
+4. 作品ができたら、[Playgroundからの投稿手順](https://snext1220.github.io/stext-next/manual/playground-submission.html)に沿って投稿します。提出フォームの「分類」に `AIx` と明記してください。ほかの分類がある場合は、カンマで区切って入力します。
 
 募集期間は現時点では設定していません。
