@@ -39,7 +39,9 @@ AIを使おう。そして、人間の魂を作品へどう込め、凝縮する
 3. AIの支援を受けながら作品を制作し、Playground で検査・試遊します。主な分岐や結末を実際に確認し、必要に応じて修正します。
 4. 作品ができたら、[Playgroundからの投稿手順](https://snext1220.github.io/stext-next/manual/playground-submission.html)に沿って投稿します。提出フォームの「分類」に `AIx` と明記してください。ほかの分類がある場合は、カンマで区切って入力します。
 
-募集期間は現時点では設定していません。
+## 募集期限
+
+現時点で、募集期限は設定していません（参加はいつでも歓迎です！）
 
 ## AI活用はひとつの手段
 
@@ -48,7 +50,7 @@ NTextでのシナリオ開発において、AI活用は選択肢のひとつに�
 従来と同じく、シナリオのすべてを人間の手で書き上げることも（当然！）可能です。
 その場合の投稿の窓口として、以下の企画もソーサリアン Textの時から引き続き有効なので、合わせてご活用いただければうれしいです。
 
-### 「[Playground100祭](https://github.com/snext1220/stext-next/wiki/NText-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86)
+### [Playground100祭](https://github.com/snext1220/stext-next/wiki/NText-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86)
 
 正式リリースされた「NText Playground」を利用して、自分のアイデアを形にしよう！
 
