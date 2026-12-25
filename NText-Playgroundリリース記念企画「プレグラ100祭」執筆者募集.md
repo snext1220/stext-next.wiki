@@ -6,7 +6,7 @@
 
 「NText Playground」（略称：プレグラ）とは、ブラウザー上で動作するNText向けシナリオ実行環境のこと。シナリオのストーリー全体の流れをフロー図で確認しながらシナリオを作成でき、編集中のシナリオをその場で試遊できます。詳しくは、[Playground入門](https://snext1220.github.io/stext-next/manual/playground.html)も参照してください。
 
-![https://snext1220.github.io/stext-next/manual/image/playground-04-branching-current.png](Playgroundのメイン画面)
+![Playgroundのメイン画面](https://snext1220.github.io/stext-next/manual/image/playground-04-branching-current.png)
 
 ## 企画概要
 
@@ -35,3 +35,5 @@
   + 「Playgroundにこんな機能が欲しい！」 -> [システム改定の要望スレ](https://github.com/snext1220/stext-next/discussions/23)
   + 「Playgroundをこんな形で利用した！」などの制作話 -> [シナリオ執筆についてなんでも](https://github.com/snext1220/stext-next/discussions/13)
 + より短い作品を作りたい方には「[ミニミニ30祭](url)」もあります。
+
+![ミニミニ30祭](https://www.web-deli.com/sorcerian/text/image/banner/mini30.png)
