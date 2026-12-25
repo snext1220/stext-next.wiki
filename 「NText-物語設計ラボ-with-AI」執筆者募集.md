@@ -42,3 +42,14 @@ AIを使おう。そして、人間の魂を作品へどう込め、凝縮する
 4. 作品ができたら、[Playgroundからの投稿手順](https://snext1220.github.io/stext-next/manual/playground-submission.html)に沿って投稿します。提出フォームの「分類」に `AIx` と明記してください。ほかの分類がある場合は、カンマで区切って入力します。
 
 募集期間は現時点では設定していません。
+
+## AI活用はひとつの手段
+
+NTextでのシナリオ開発において、AI活用は選択肢のひとつにすぎません。
+
+従来と同じく、シナリオのすべてを人間の手で書き上げることも（当然！）可能です。
+その場合の投稿の窓口として、以下の企画もソーサリアン Textの時から引き続き有効なので、合わせてご活用いただければうれしいです。
+
+![Playground100祭](https://snext1220.github.io/stext-next/assets/site/banner/pg100.png)
+
+![ミニミニ30祭](https://snext1220.github.io/stext-next/assets/site/banner/mini30.png)
