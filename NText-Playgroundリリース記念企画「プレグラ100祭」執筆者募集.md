@@ -34,6 +34,6 @@
 + Playground連動企画ということで、Playgroundに関わる話題投稿も大歓迎です。以下のスレッドからぜひお送りください。
   + 「Playgroundにこんな機能が欲しい！」 -> [システム改定の要望スレ](https://github.com/snext1220/stext-next/discussions/23)
   + 「Playgroundをこんな形で利用した！」などの制作話 -> [シナリオ執筆についてなんでも](https://github.com/snext1220/stext-next/discussions/13)
-+ より短い作品を作りたい方には「[ミニミニ30祭](url)」もあります。
++ より短い作品を作りたい方には「[ミニミニ30祭](https://github.com/snext1220/stext-next/wiki/%E3%83%9F%E3%83%8B%E3%83%9F%E3%83%8B30%E7%A5%AD-%E2%80%94-NText%E3%81%A7%E5%B0%8F%E3%81%95%E3%81%AA%E7%89%A9%E8%AA%9E%E3%81%AB%E6%8C%91%E6%88%A6%E3%81%97%E3%82%88%E3%81%86%EF%BC%81)」もあります。
 
 ![ミニミニ30祭](https://snext1220.github.io/stext-next/assets/site/banner/mini30.png)
