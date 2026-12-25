@@ -19,7 +19,7 @@
 
 これまでに公開されたPlayground100祭の作品は、[書庫](https://snext1220.github.io/stext-next/)で「Playground100祭」を検索してご覧ください。分量や題材、ゲームの仕組みなど、さまざまな作例があります。
 
-## 公開予定
+## 募集期限
 
 現時点で、募集期限は設定していません（参加はいつでも歓迎です！）
 
@@ -36,4 +36,4 @@
   + 「Playgroundをこんな形で利用した！」などの制作話 -> [シナリオ執筆についてなんでも](https://github.com/snext1220/stext-next/discussions/13)
 + より短い作品を作りたい方には「[ミニミニ30祭](url)」もあります。
 
-![ミニミニ30祭](https://www.web-deli.com/sorcerian/text/image/banner/mini30.png)
+![ミニミニ30祭](https://snext1220.github.io/stext-next/assets/site/banner/mini30.png)
