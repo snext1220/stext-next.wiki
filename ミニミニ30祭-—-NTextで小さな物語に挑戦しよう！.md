@@ -12,14 +12,6 @@
 + 開発環境は、専用のPlaygroundをはじめ、何を使っても良し！自分に合った道具で制作してください。
   + Playgroundの使い方は、[Playground入門](https://snext1220.github.io/stext-next/manual/playground.html)も参照してください。
 
-## シナリオ作成方法の一例
-
-1. 描きたい場面やアイデアをひとつ選び、短い物語の始まりと終わりを考えます。
-2. Playgroundでシーンと選択肢を作り、物語の流れを組み立てます。
-3. ［検査］で設定を確認し、［試遊］で選択肢や結末まで遊べるか確かめます。
-
-Playgroundを初めて使う方は[Playground入門](https://snext1220.github.io/stext-next/manual/playground.html)、検査や試遊については[検査と試遊のマニュアル](https://snext1220.github.io/stext-next/manual/playground-check-play.html)をご覧ください。
-
 ## 公開作品
 
 これまでに公開されたミニミニ30祭の作品は、[書庫](https://snext1220.github.io/stext-next/)で「ミニミニ30祭」を検索してご覧ください。短い作品のアイデアやまとめ方の参考になります。
